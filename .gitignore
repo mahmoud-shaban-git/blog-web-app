@@ -1,0 +1,61 @@
+# ----------------------------
+# Frontend: blog-app-frontend
+# ----------------------------
+
+# Dependencies
+blog-app-frontend/node_modules/
+blog-app-frontend/.pnp
+blog-app-frontend/.pnp.js
+
+# Build output
+blog-app-frontend/dist/
+blog-app-frontend/.next/
+blog-app-frontend/out/
+
+# Debug / Logs
+blog-app-frontend/npm-debug.log*
+blog-app-frontend/yarn-debug.log*
+blog-app-frontend/yarn-error.log*
+blog-app-frontend/pnpm-debug.log*
+
+# Env files
+blog-app-frontend/.env
+blog-app-frontend/.env.local
+blog-app-frontend/.env.development.local
+blog-app-frontend/.env.test.local
+blog-app-frontend/.env.production.local
+
+# Editor
+blog-app-frontend/.vscode/
+
+# ----------------------------
+# Backend: blog-app (Spring Boot)
+# ----------------------------
+
+# Build output
+blog-app/target/
+blog-app/build/
+
+# Logs
+blog-app/*.log
+
+# IDE / Tools
+blog-app/.idea/
+blog-app/.project
+blog-app/.classpath
+blog-app/.settings/
+blog-app/.factorypath
+
+# Env files
+blog-app/.env
+
+# ----------------------------
+# Global
+# ----------------------------
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# IntelliJ / Eclipse workspace
+*.iml

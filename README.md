@@ -3,8 +3,7 @@
 Eine moderne **Blog Plattform**, entwickelt mit **Spring Boot** (Backend) und **React** (Frontend).  
 Benutzer können Beiträge erstellen, kategorisieren, nach Tags suchen und rollenbasiert auf Inhalte zugreifen.  
 
-![Blog App Demo](./blog-app-crud-gif.gif)  
-![Login Demo](./Login-Blog-App-ezgif.com-video-to-gif-converter.gif)  
+
 
 ---
 
@@ -58,7 +57,11 @@ npm run dev
 
 
 # 📸 Screenshots / Demo
+![Login Demo](./Login-Blog-App-ezgif.com-video-to-gif-converter.gif)  
+![Blog App Demo](./blog-app-crud-gif.gif)  
 
+
+--- 
 
 - Backend auf: http://localhost:8080
 
